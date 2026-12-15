@@ -6,6 +6,8 @@
     <title>Rob Zellem | Astrophysicist & Science Communicator</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for professional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
     <header>
@@ -14,8 +16,8 @@
             <nav>
                 <ul>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#research">Research</a></li>
-                    <li><a href="#comms">Communications</a></li>
+                    <li><a href="#missions">Missions & Research</a></li>
+                    <li><a href="#awards">Awards</a></li>
                     <li><a href="https://scixplorer.org/search?p=1&q=zellem&sort=score+desc&sort=date+desc&d=astrophysics" target="_blank">Publications</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
@@ -24,9 +26,9 @@
     </header>
 
     <section id="hero">
-        <div class="container">
+        <div class="container hero-content">
             <h2>Bridging Rigorous Exoplanet Science and Public Engagement</h2>
-            <p>Astrophysicist at NASA's Goddard Space Flight Center shaping the future of the Habitable Worlds Observatory (HWO).</p>
+            <p>Astrophysicist at NASA Goddard Space Flight Center advancing next-generation flagship missions through technical expertise and strategic community engagement.</p>
         </div>
     </section>
 
@@ -35,53 +37,58 @@
         <div class="about-content">
             <img src="https://science.gsfc.nasa.gov/images/Photos/123357/10520241597_zellem_astro_1600.jpg.webp" alt="Rob Zellem Headshot" class="profile-img">
             <div class="about-text">
-                <p>As an astrophysicist at NASA Goddard Space Flight Center (GSFC), I specialize in exoplanet atmospheres, transit spectroscopy, and science communications. My career is driven by a dual passion: executing highly technical exoplanet atmospheric modeling and translating those complex concepts into compelling narratives for the broader science community and the public.</p>
-                <p>My current work focuses heavily on optimizing the science yield for the upcoming Habitable Worlds Observatory (HWO), ensuring that the mission's hardware and software architectures are fully prepared to characterize worlds like WASP-43b, TOI-421 b, and TRAPPIST-1e.</p>
+                <p>As an astrophysicist at NASA's Goddard Space Flight Center (GSFC), my research focuses on the characterization of exoplanet atmospheres using both transit and direct imaging methods. My career is driven by a dual passion: executing highly technical atmospheric modeling and translating those complex concepts into compelling narratives for the broader science community and the public.</p>
+                <p>I currently serve as the co-lead for Science Community Engagement for the Habitable Worlds Observatory (HWO) and a member of its Project Science Team. By uniting the roles of technical expert and communications leader, my ultimate goal is to ensure that flagship missions maintain robust, transparent, and inspiring dialogues with both expert astrophysicists and the general public.</p>
             </div>
         </div>
     </section>
 
-    <section id="research" class="container content-section bg-light">
-        <h2>Technical Research</h2>
+    <section id="missions" class="container content-section bg-light">
+        <h2>Mission Involvement & Technical Research</h2>
         <div class="grid-layout">
             <div class="card">
-                <h3>HWO Trade Studies</h3>
-                <p>Leading comprehensive trade studies for HWO's High Resolution Imager (HRI). My work utilizes forward modeling and retrieval codes (like POSEIDON and MultiNest) to evaluate how clear, cloudy, and hazy atmospheres impact spectral precision across various wavelength bounds and spectral resolutions.</p>
+                <i class="fa-solid fa-satellite"></i>
+                <h3>Habitable Worlds Observatory</h3>
+                <p><strong>Science Community Engagement Co-lead & Project Science Team Member</strong><br>Developing strategic community engagement frameworks while leading comprehensive transit spectroscopy trade studies. My technical work utilizes forward modeling and retrieval codes (like POSEIDON) to evaluate how clear, cloudy, and hazy atmospheres impact spectral precision across various architectures.</p>
             </div>
             <div class="card">
-                <h3>Transit Spectroscopy</h3>
-                <p>Characterizing exoplanet atmospheres through transit and eclipse spectroscopy. I utilize computational high-performance environments (like GSFC ADAPT) to run robust simulations that inform optimal observing strategies for next-generation flagship missions.</p>
+                <i class="fa-solid fa-users-viewfinder"></i>
+                <h3>Exoplanet Watch</h3>
+                <p><strong>Project Scientist & Lead</strong><br>Founder and lead of a global citizen science project that invites the public to observe transiting exoplanets. This initiative updates ephemerides to ensure the efficient use of large telescope time, democratizing science by allowing amateur astronomers to directly enhance real NASA missions.</p>
             </div>
             <div class="card">
+                <i class="fa-solid fa-telescope"></i>
                 <h3>Roman Space Telescope</h3>
-                <p>Adapting stellar activity correction factors to quantify systematic errors in reflected-light direct imaging. This framework applies to both the Roman Coronagraph Instrument (CGI) and future HWO direct imaging efforts.</p>
+                <p><strong>Project Science Team Member</strong><br>Member of the Roman Space Telescope and Roman Coronagraph Project Science teams. I previously led the development of the coronagraph science calibration plan and have worked on adapting stellar activity correction factors to quantify systematic errors in reflected-light direct imaging.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-globe"></i>
+                <h3>Pandora & Ariel</h3>
+                <p><strong>Science Team Member</strong><br>Coordinating ground-based observations through Exoplanet Watch as the Ground-based Sub-working Group Lead for the Pandora SmallSat. I am also a science team member supporting the NASA CASE contribution to ESA's Ariel mission.</p>
             </div>
         </div>
         <div class="text-center" style="margin-top: 40px;">
-            <a href="https://scixplorer.org/search?p=1&q=zellem&sort=score+desc&sort=date+desc&d=astrophysics" class="btn" target="_blank">View My Publications</a>
+            <a href="https://scixplorer.org/search?p=1&q=zellem&sort=score+desc&sort=date+desc&d=astrophysics" class="btn" target="_blank"><i class="fa-solid fa-book-open"></i> View My Publications</a>
         </div>
     </section>
 
-    <section id="comms" class="container content-section">
-        <h2>Science Communications & Citizen Science</h2>
-        <p>Science is only as impactful as how well it is communicated. I am dedicated to uniting the roles of technical expert and communications leader. By merging Science Community Engagement and Public Communications, I aim to ensure that flagship missions like HWO maintain robust, transparent, and inspiring dialogues with both expert astrophysicists and the general public.</p>
-        
-        <div class="grid-layout comms-grid">
-            <div class="card">
-                <h3>Exoplanet Watch</h3>
-                <p>Founder and lead of Exoplanet Watch, a citizen science project that invites the public to observe transiting exoplanets. This initiative not only democratizes science by allowing amateur astronomers to contribute to real NASA missions, but it also helps optimize observing time for flagship observatories.</p>
-            </div>
-            <div class="card">
-                <h3>HWO Community Engagement</h3>
-                <p>Developing strategic frameworks to communicate the Habitable Worlds Observatory's highly technical milestones to the broader astronomical community and the public, paving the way for the next generation of space telescope science.</p>
-            </div>
+    <section id="awards" class="container content-section">
+        <h2>Selected Honors & Awards</h2>
+        <div class="awards-list">
+            <ul>
+                <li><strong>NASA Exceptional Public Achievement Medal (2024)</strong> <br> For leading the creation of Exoplanet Watch, allowing citizen scientists to undertake exoplanet science and enhance NASA missions.</li>
+                <li><strong>JPL Team Award (2024)</strong> <br> For work on Roman Coronagraph Full Functional Testing.</li>
+                <li><strong>NASA Award (2023)</strong> <br> For contributing to the Exoplanet Explorers Program.</li>
+                <li><strong>JPL Voyager Award (2022)</strong> <br> For contribution to the Roman Coronagraph Science Community Engagement and support of the Alignment and Calibration Functional Description Document.</li>
+                <li><strong>Galileo Circle Award (2012, 2015)</strong> <br> For Excellence in the Sciences during my tenure at the University of Arizona.</li>
+            </ul>
         </div>
     </section>
 
     <section id="contact" class="container content-section bg-light text-center">
         <h2>Get In Touch</h2>
-        <p>Interested in collaborating on exoplanet research or discussing science communications strategies?</p>
-        <a href="https://github.com/rzellem" class="btn" target="_blank">View My GitHub</a>
+        <p>Interested in collaborating on exoplanet transit spectroscopy, mission formulation, or discussing science communications strategies?</p>
+        <a href="https://github.com/rzellem" class="btn" target="_blank"><i class="fa-brands fa-github"></i> View My GitHub</a>
     </section>
 
     <footer>
