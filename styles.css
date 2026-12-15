@@ -359,3 +359,29 @@ footer {
 @media (max-width: 768px) {
     .header-container {
         flex-direction: column;
+        text-align: center;
+    }
+    nav ul {
+        margin-top: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    nav ul li {
+        margin: 5px 10px;
+    }
+    .hero-content h2 {
+        font-size: 2.2rem;
+    }
+    .hero-buttons .btn {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+    }
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-img {
+        margin-bottom: 20px;
+    }
+}
