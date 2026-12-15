@@ -110,11 +110,35 @@ nav ul li a:hover {
     text-align: center;
 }
 
+/* About Section & Profile Image */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    border: 4px solid var(--primary-color);
+}
+
+.about-text {
+    flex: 1;
+}
+
 /* Grid Layout for Cards */
 .grid-layout {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
+}
+
+.comms-grid {
+    margin-top: 40px;
 }
 
 .card {
@@ -174,5 +198,9 @@ footer {
     }
     #hero h2 {
         font-size: 2rem;
+    }
+    .about-content {
+        flex-direction: column;
+        text-align: center;
     }
 }
